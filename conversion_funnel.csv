@@ -1,0 +1,4 @@
+stage,event_rows,unique_users,ratio_to_view_count,ratio_to_previous_stage_count
+view,32811,10453,1.0,
+shopping_cart,6004,3036,0.29044294,0.29044294
+purchase,4844,1081,0.10341529,0.35606061

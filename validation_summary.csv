@@ -1,0 +1,12 @@
+metric,value
+event_rows,43659
+excluded_invalid_rows,0
+first_observation_date,2020-09-24
+last_observation_date,2021-02-28
+unique_users_any_stage,10459
+unique_viewers,10453
+unique_cart_users,3036
+unique_purchasers,1081
+purchasers_also_observed_cart,1042
+purchasers_also_observed_view,1075
+users_observed_in_all_three_stages,1042
