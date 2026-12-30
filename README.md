@@ -1,5 +1,7 @@
 # E-commerce Conversion Funnel and Cohort Retention Analysis
 
+![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
 **Primary analytics tool:** Excel / Google Sheets (spreadsheet analytics, pivot tables and cohort analysis)
 
 **Mautaz Irar | TripleTen Business Intelligence Analytics academic project**
