@@ -1,5 +1,7 @@
 # E-commerce Conversion Funnel and Cohort Retention Analysis
 
+**Primary analytics tool:** Excel / Google Sheets (spreadsheet analytics, pivot tables and cohort analysis)
+
 **Mautaz Irar | TripleTen Business Intelligence Analytics academic project**
 
 This project examines e-commerce website activity to identify gaps between browsing, shopping cart activity and purchases, then measures repeat purchase behavior across monthly customer cohorts.
